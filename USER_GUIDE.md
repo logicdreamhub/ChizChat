@@ -1,6 +1,6 @@
 # ChizChat — User Guide
 
-**Version 3.3.3** · Android · Windows · Linux
+**Version 3.4.0** · Android · Windows · Linux
 
 ---
 
@@ -146,7 +146,7 @@ sidebar, to open **Settings**. It's a short list, and each row shows its current
 | Row | Shows | Opens |
 |---|---|---|
 | **Your name and avatar** (the card at the top) | Your display name | **Edit profile** |
-| **Appearance** | Dark, Light or System | The theme picker |
+| **Appearance** | Dark, Light or System | The theme picker, and switches for emoji, link previews and typing |
 | **Backup & restore** | When you last backed up, or **Never** in amber | Back up and restore |
 | **Offline delivery** | Off, or **On** with how many friends can reach you | [Offline delivery](#offline-delivery-through-quiver-on-by-default) |
 | **About** | The app version | What ChizChat does, plus version and build |
@@ -165,7 +165,9 @@ Changes apply straight away, except on **Edit profile**, which has its own **Sav
       small thumbnail before being shared, so it costs almost nothing to send.
 - **Appearance**: **Dark** (the default), **Light**, or **System**, which follows your phone's
   light/dark setting and switches with it. It applies to Personal and Work alike. **Turn text
-  faces into emoji** (on by default) converts :D, <3 and similar when you send.
+  faces into emoji** (on by default) converts :D, <3 and similar when you send. **Link previews**,
+  **Show when I'm typing** and **Typing sound** are here too, all on by default. See
+  [Link previews](#link-previews) and [Typing indicator](#typing-indicator).
 - **About**: the version and build, for example *3.0.7 · build 494*. Quote them when reporting a
   problem.
 
@@ -375,6 +377,27 @@ Open a chat by tapping a friend. The message box is at the bottom.
   **➤**. On a computer, **Enter** sends and **Shift+Enter** starts a new line.
 - The box grows as you type, up to about five lines, then scrolls.
 
+### Link previews
+
+When you send a link in a friend chat, a thread or a room, it gets a card with the page's picture,
+title and description. Your device opens the website to make the card and sends it with the message,
+so the site can see *your* internet address, but never the address of the people you send it to.
+
+- If the site is slow, your message goes out at once and the card follows.
+- Sign-in and password-reset links, and addresses on your local network, get no card.
+- Workspace chats, and forwarded or scheduled messages, don't get cards yet.
+- To turn cards off: **Settings → Appearance → Link previews**.
+
+### Typing indicator
+
+In friend chats, threads and rooms you see **"typing…"** in the header and a bubble with moving dots
+where the next message will appear. Threads and rooms show who it is. You may also hear a soft sound
+in the chat you have open; it stays silent in muted chats, during calls and while you record.
+
+Under **Settings → Appearance**, **Show when I'm typing** stops telling others (you still see
+theirs), and **Typing sound** turns the sound off. Workspace and Nearby-only chats don't show typing
+yet.
+
 ### Quick replies
 
 Saved answers for things you send often: prices, opening hours, payment details.
@@ -523,7 +546,7 @@ read it. The count only ever goes up; someone leaving can't un-see what they alr
 
 Tap **📎** to the left of the message box. A small menu opens:
 
-- **Photos & videos** — opens your photo/video picker.
+- **Photos & videos** — opens your phone's gallery (on a computer, a file picker).
 - **Camera** — *phone only.* Take a photo and it sends straight away.
 - **File** — opens the general file picker. You can select **multiple files**.
 
@@ -798,8 +821,21 @@ If the room shows **"No other peers connected."** but you know people are there,
 **reconnect** button on that notice — it renews your connection identity, which fixes the case
 where your device's registration has gone stale. The app restarts and puts you back in the room.
 
-> Rooms have **no history for anyone who wasn't there**, and no server keeping the room alive.
-> Pick a room name only your group knows.
+### Messages you missed in a room
+
+If you were away, messages from people you have already met in the room still reach you:
+
+- **When you are both back**, each member's device resends its own messages that you lack, from the
+  last 7 days and up to 200 messages.
+- **Through Quiver**, when [offline delivery](#offline-delivery-through-quiver-on-by-default) is on:
+  messages wait for you, sealed, on your server, even if the sender has gone by then. Large photos
+  and files still need you both online.
+
+Copies go only to people the sender met in the room within the last 7 days, 20 at most. **Leave
+room** ends it for you. Everyone needs version 3.4.0 or newer.
+
+> Someone **new** to a room doesn't see what was said before they joined, and no server keeps the
+> room alive. Pick a room name only your group knows.
 
 ---
 
@@ -1137,6 +1173,11 @@ need to be on the same local network as the other person; a hotspot is enough.
   one you choose, and none if you disconnect. Messages left there are end-to-end encrypted to your key and signed by the sender inside the encryption.
   The operator sees when something arrives for your account and its size, not its content or who
   sent it. Unread messages are deleted after the server's retention period (usually 30 days).
+- **Link previews are made by the sender.** When you send a link, your device opens that website, so
+  the site sees your internet address. Receiving a link never contacts the site. Turn this off under
+  **Settings → Appearance**.
+- **"Typing…" is never stored.** It goes only to people connected at that moment, and you can turn it
+  off.
 - **Your history is local.** Uninstalling removes it. There is no account recovery — only a backup
   you made yourself brings it back.
 - **Business accounts** share their business profile (not their payment details) with their
@@ -1160,8 +1201,8 @@ Being honest about the edges:
   internet they can go through ChizChat's relay when a direct link isn't possible, which adds a
   little delay.
 - **Nearby is Android and desktop only**, over local Wi-Fi.
-- **Rooms have no history for people who weren't there**, and no moderation — anyone with the name
-  can join.
+- **Rooms have no history for newcomers**, and no moderation — anyone with the name can join. Members
+  who were away get missed messages from the last 7 days, not older ones.
 - **The signalling database has no authentication.** It cannot be enumerated (a caller must know
   an exact key), but this is a known gap on the roadmap.
 - **Read receipts require both sides on a recent version.** Older builds simply show no ticks —
@@ -1169,5 +1210,5 @@ Being honest about the edges:
 
 ---
 
-*ChizChat 2.4.38 — built by Sagitta Technologies.*
+*ChizChat 3.4.0 — built by Sagitta Technologies.*
 *Report an issue: https://github.com/logicdreamhub/ChizChat*

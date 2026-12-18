@@ -3,7 +3,7 @@
 **A peer-to-peer messenger.** Your messages and files travel directly from your device to the
 other person's device whenever they can — your conversations are not kept on a ChizChat server.
 
-Current version: **3.3.3** · Android · Windows · Linux
+Current version: **3.4.0** · Android · Windows · Linux
 
 ---
 
@@ -13,9 +13,9 @@ All files are on the [**latest release**](https://github.com/logicdreamhub/ChizC
 
 | Platform | File | Size |
 |---|---|---|
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.sagitta.chizchat) (automatic updates), or [`ChizChat-3.3.3.apk`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat-3.3.3.apk) | 11 MB |
-| **Windows** | [`ChizChat.Setup.3.3.3.exe`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat.Setup.3.3.3.exe) | 148 MB |
-| **Linux (Debian/Ubuntu)** | [`chizchat_3.3.3_amd64.deb`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/chizchat_3.3.3_amd64.deb) | 130 MB |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.sagitta.chizchat) (automatic updates), or [`ChizChat-3.4.0.apk`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat-3.4.0.apk) | 11 MB |
+| **Windows** | [`ChizChat.Setup.3.4.0.exe`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat.Setup.3.4.0.exe) | 148 MB |
+| **Linux (Debian/Ubuntu)** | [`chizchat_3.4.0_amd64.deb`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/chizchat_3.4.0_amd64.deb) | 131 MB |
 
 **Installing the APK:** download it on your phone, open it, and allow your browser or file manager
 to install unknown apps when Android asks. Android 7.0 or newer. If you already have ChizChat from
@@ -26,7 +26,7 @@ itself, so download each new release from this page.
 **Installing on Linux:**
 
 ```sh
-sudo apt install ./chizchat_3.3.3_amd64.deb
+sudo apt install ./chizchat_3.4.0_amd64.deb
 ```
 
 ---
@@ -43,64 +43,43 @@ ChizChat gives you four ways to reach people, and you can use all of them at onc
 | **Workspace** | **No** — office LAN | Colleagues and teams on the same office network |
 
 Alongside messaging: voice and video calls, screen sharing, voice messages, photo/file/folder
-transfer, read receipts, QR-code pairing, threads, and notes and checklists.
+transfer, read receipts, typing indicator, link previews, QR-code pairing, threads, and notes and
+checklists.
 
-## New in 3.3.3
+## New in 3.4.0
 
-3.3.3 chats with 3.3.3 as before. Threads need 3.3.3 on every member's device: friends on
-older versions are marked in the invite list and join once they update.
+3.4.0 chats with 3.3.3 as before. Typing and missed room messages need 3.4.0 on both sides;
+older versions simply don't show them.
 
-**Threads**
-- A chat about **one topic** (a trip, an event, an order) with the friends it concerns. They
-  don't need to know each other. Find them under **Groups**.
-- **Polls**, **task lists** everyone can tick off, and **events** with Going / Maybe / Can't go
-  and a reminder.
-- **Mark decisions** so nobody has to scroll for them. Photos, files, voice messages,
-  reactions, edits, and *Seen by*.
-- **Close** a thread with an outcome when it's done, reopen it any time, and **export a
-  summary** to keep or print.
-- There is no server: the creator's phone passes messages on, so they move while the creator
-  is online.
+**Link previews**
+- A link you send gets a **card with the page's picture, title and description**, in friend
+  chats, threads and rooms.
+- Your device makes the card and sends it along, so **receiving a link never contacts the
+  website**. Turn previews off under **Settings → Appearance**.
 
-**Notes and checklists**
-- Keep a checklist or a plain note with each chat, with due dates and pinning.
-- **Long-press** any message → *Add to notes*. Send a copy to a friend, who can save it as
-  their own.
-
-**Chats**
-- **Edit** messages you sent, and **pin** up to three messages in a chat.
-- Search jumps **straight to the message** and highlights it.
-- Unsent text is kept as a **draft** for each chat.
-- **Paste** screenshots, photos and files into a chat, with a preview before sending.
-- Files: **Open with…**, **Save to device** and **Show in folder**.
-
-**Support for businesses**
-- **Tickets** in one-to-one chats: open, waiting, resolved, closed, with a rating at the end.
-- Customers can send **device info** (they see and choose every part first).
+**Typing indicator**
+- See **"typing…"** and a bubble where the next message will appear, in friend chats, threads
+  and rooms, with names in groups.
+- A **soft sound** for the chat you have open. It stays silent in muted chats, during calls and
+  while you record.
+- Both can be turned off under **Settings → Appearance**.
 
 **Rooms**
-- Leave a room and rejoin it later from the list of rooms you've joined.
-- Safer rooms: nobody can post as someone else.
+- **Messages reach members who were away.** Members resend what others missed when they meet
+  again, and text can wait, end-to-end encrypted, on a member's Quiver server.
+- This covers people you met in the room within the last 7 days, up to 20. **Leave room** ends it.
+  Someone new still doesn't see what was said before they joined.
 
-**Remote control** (desktop screen sharing in direct chats)
-- Allowing control now works: mouse, clicks, scrolling and typing. A phone can control a
-  computer with touch gestures and its own keyboard row.
-
-**Workspace**
-- Team files reach every member who accepts. Reactions reach workmates and teams.
-- Team messages show **who they did not reach**.
-
-**Nearby**
-- **Reactions** now reach the other phone.
-- Friend requests can't be faked: only someone you asked can accept.
-- The radar only counts people who are actually around, and says when a request can't reach
-  someone.
+**Photos, videos and voice messages**
+- On Android, **Photos & videos** opens the phone's gallery instead of a file browser.
+- An empty recording now says so, and leaving a chat cancels a recording.
 
 **Fixes**
-- Local Wi-Fi chats (Nearby and Workspace) **reconnect on their own** after an app restart.
-  Before, messages could be lost while showing as sent.
-- On tablets and wide windows, the long-press menu now opens beside the message instead of
-  hiding under the chat list.
+- A message to a friend whose connection drops right after you send it can now wait on their
+  Quiver server, instead of only on your phone.
+- A display error shows a **Reload** button instead of a blank app.
+- Windows and Linux: ChizChat no longer stops with an error when another program uses port
+  13337. Only finding people nearby is off until the port is free.
 
 ## Run your own Quiver server
 
