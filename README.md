@@ -3,7 +3,7 @@
 **A peer-to-peer messenger.** Your messages and files travel directly from your device to the
 other person's device whenever they can — your conversations are not kept on a ChizChat server.
 
-Current version: **3.4.0** · Android · Windows · Linux
+Current version: **3.5.0** · Android · Windows · Linux
 
 ---
 
@@ -13,9 +13,9 @@ All files are on the [**latest release**](https://github.com/logicdreamhub/ChizC
 
 | Platform | File | Size |
 |---|---|---|
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.sagitta.chizchat) (automatic updates), or [`ChizChat-3.4.0.apk`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat-3.4.0.apk) | 11 MB |
-| **Windows** | [`ChizChat.Setup.3.4.0.exe`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat.Setup.3.4.0.exe) | 148 MB |
-| **Linux (Debian/Ubuntu)** | [`chizchat_3.4.0_amd64.deb`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/chizchat_3.4.0_amd64.deb) | 131 MB |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.sagitta.chizchat) (automatic updates), or [`ChizChat-3.5.0.apk`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat-3.5.0.apk) | 12 MB |
+| **Windows** | [`ChizChat.Setup.3.5.0.exe`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/ChizChat.Setup.3.5.0.exe) | 149 MB |
+| **Linux (Debian/Ubuntu)** | [`chizchat_3.5.0_amd64.deb`](https://github.com/logicdreamhub/ChizChat/releases/latest/download/chizchat_3.5.0_amd64.deb) | 132 MB |
 
 **Installing the APK:** download it on your phone, open it, and allow your browser or file manager
 to install unknown apps when Android asks. Android 7.0 or newer. If you already have ChizChat from
@@ -26,7 +26,7 @@ itself, so download each new release from this page.
 **Installing on Linux:**
 
 ```sh
-sudo apt install ./chizchat_3.4.0_amd64.deb
+sudo apt install ./chizchat_3.5.0_amd64.deb
 ```
 
 ---
@@ -43,43 +43,48 @@ ChizChat gives you four ways to reach people, and you can use all of them at onc
 | **Workspace** | **No** — office LAN | Colleagues and teams on the same office network |
 
 Alongside messaging: voice and video calls, screen sharing, voice messages, photo/file/folder
-transfer, read receipts, typing indicator, link previews, QR-code pairing, threads, and notes and
-checklists.
+transfer, read receipts, typing indicator, link previews, QR-code pairing, contact cards, animated
+stickers, threads, and notes and checklists.
 
-## New in 3.4.0
+## New in 3.5.0
 
-3.4.0 chats with 3.3.3 as before. Typing and missed room messages need 3.4.0 on both sides;
-older versions simply don't show them.
+3.5.0 chats with older versions as before. Contact cards and the identity check need 3.5.0 on both
+sides. In older versions, CC stickers appear as words.
 
-**Link previews**
-- A link you send gets a **card with the page's picture, title and description**, in friend
-  chats, threads and rooms.
-- Your device makes the card and sends it along, so **receiving a link never contacts the
-  website**. Turn previews off under **Settings → Appearance**.
+> **Please make a new backup after updating** (**Settings → Backup & restore**). Backups made before
+> 3.5.0 don't include your security key. If you restore one, your friends will be asked to confirm
+> it's really you.
 
-**Typing indicator**
-- See **"typing…"** and a bubble where the next message will appear, in friend chats, threads
-  and rooms, with names in groups.
-- A **soft sound** for the chat you have open. It stays silent in muted chats, during calls and
-  while you record.
-- Both can be turned off under **Settings → Appearance**.
+**Safer chats**
+- Friends now **prove who they are** before a chat connects, so nobody else can use a friend's
+  ChizChat ID. It happens by itself once both of you have 3.5.0.
+- If a friend's security key changes, for example on a new phone, ChizChat asks you to check with
+  them first.
 
-**Rooms**
-- **Messages reach members who were away.** Members resend what others missed when they meet
-  again, and text can wait, end-to-end encrypted, on a member's Quiver server.
-- This covers people you met in the room within the last 7 days, up to 20. **Leave room** ends it.
-  Someone new still doesn't see what was said before they joined.
+**Adding friends**
+- **Share contact**: send a friend's contact as a card, and the other person can add them with one
+  tap. You can turn off sharing of your own contact under **Settings → Privacy**.
+- **Scan a code** in Add Friend also reads invite QR codes, such as a shop's poster.
 
-**Photos, videos and voice messages**
-- On Android, **Photos & videos** opens the phone's gallery instead of a file browser.
-- An empty recording now says so, and leaving a chat cancels a recording.
+**CC, the ChizChat mascot**
+- **12 animated stickers**, with or without words, in friend chats, threads and rooms.
+- CC welcomes new users and celebrates new friends. Choose less movement or none under
+  **Settings → Appearance → Show CC**.
 
-**Fixes**
-- A message to a friend whose connection drops right after you send it can now wait on their
-  Quiver server, instead of only on your phone.
-- A display error shows a **Reload** button instead of a blank app.
-- Windows and Linux: ChizChat no longer stops with an error when another program uses port
-  13337. Only finding people nearby is off until the port is free.
+**Calls**
+- A **small call window** you can move, mute and hang up while you keep chatting, also for video
+  calls.
+- Turning on the camera no longer opens the microphone a second time, which could silence a call.
+
+**Business bots**
+- Companies can run their own ChizChat bot. If you are its owner, you can **read its chats and answer
+  them yourself** in ChizChat, and see which customers need an answer.
+
+**Also new**
+- **Swipe from the left edge** of an open chat to go back.
+- Waiting messages arrive sooner after a lost connection, and "delivered" now always means saved.
+- The chat keeps following when a long reply arrives while it is still scrolling.
+- Small screens: the catalog's price box, the ⋮ menu and the screen sharing buttons stay in view.
 
 ## Run your own Quiver server
 

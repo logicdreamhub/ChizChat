@@ -1,6 +1,6 @@
 # ChizChat — User Guide
 
-**Version 3.4.0** · Android · Windows · Linux
+**Version 3.5.0** · Android · Windows · Linux
 
 ---
 
@@ -66,7 +66,7 @@ ChizChat gives you four ways to reach people, and you can use all of them at onc
 
 ### First run
 
-On first launch you'll see the **setup screen**:
+On first launch **CC**, the ChizChat mascot, says hello on the **setup screen**:
 
 1. Under **What should friends call you?**, type a name. This is what other people see — it is
    not a username, there is no password, and no phone number.
@@ -122,14 +122,14 @@ ChizChat opens on your **chat list**. A bar along the bottom switches between:
 |---|---|
 | **Chats** | Friends you chat with over the internet |
 | **Nearby** | People paired in person, and the radar |
-| **Rooms** | Join or create a room — and the room you're in, to go back to it |
+| **Groups** | Your threads, and rooms: join or create one — and the room you're in, to go back to it |
 | **Work** | Workmates and teams |
 | **Me** | Settings (Work settings while you're in Work) |
 
 Chats and Nearby show how many unread messages are waiting.
 
-Tap a conversation to open it full-screen. To come back to the list, tap **‹** or press your
-phone's **back** button. Back closes anything that's open first — a menu, a photo, Settings
+Tap a conversation to open it full-screen. To come back to the list, tap **‹**, press your
+phone's **back** button, or swipe right from the left edge of the screen. Back closes anything that's open first — a menu, a photo, Settings
 — and on the list itself it puts ChizChat in the background (like the Home button) rather than
 quitting, so you stay connected.
 
@@ -146,7 +146,8 @@ sidebar, to open **Settings**. It's a short list, and each row shows its current
 | Row | Shows | Opens |
 |---|---|---|
 | **Your name and avatar** (the card at the top) | Your display name | **Edit profile** |
-| **Appearance** | Dark, Light or System | The theme picker, and switches for emoji, link previews and typing |
+| **Appearance** | Dark, Light or System | The theme picker, how much of CC to show, and switches for emoji, link previews and typing |
+| **Privacy** | | Whether friends may share your contact |
 | **Backup & restore** | When you last backed up, or **Never** in amber | Back up and restore |
 | **Offline delivery** | Off, or **On** with how many friends can reach you | [Offline delivery](#offline-delivery-through-quiver-on-by-default) |
 | **About** | The app version | What ChizChat does, plus version and build |
@@ -207,6 +208,9 @@ using the old device as that person** — two devices with one identity confuse 
 If you have contacts and haven't backed up for 30 days, a reminder appears at the top of your
 chat list. **Later** hides it for another 30 days.
 
+> **Make a new backup after updating to 3.5.0.** Older backups don't include your security key, so
+> after restoring one, your friends are asked to confirm it's really you.
+
 ### Business account
 
 For people who sell or serve customers on ChizChat. Open **Settings → Business** and turn on
@@ -259,6 +263,7 @@ Tap **Add Friend** in the Friends tab. One of you shows a code, the other scans 
 **If you're scanning their code:**
 1. Tap **Scan a code** and point your camera at their screen. It connects as soon as the code is
    read. No camera? **Upload a picture of the code** reads a screenshot instead.
+   Invite codes work here too, such as the QR code of a business.
 2. Not together? Ask them to send you the six digits, type them into the box, and tap **→**.
 
 **Not in the same place? Send an invite.** In Add Friend, tap **Share an invite** and send it
@@ -268,7 +273,8 @@ until you say so:
 1. Your friend taps the link in the invite (or copies the whole message and pastes it into
    **Add Friend → Got an invite? Paste it here**), then taps **Send a friend request**.
 2. You get **"… wants to add you"** with **Accept** and **Decline**.
-3. Accept, and you're friends on both phones.
+3. Accept, and you're friends on both phones. Two CCs celebrate with a high-five. Tap **Send “Hi!”** to open the chat
+   with a waving sticker, or **Not now**.
 
 You don't need to be online at the same moment. If you're offline when they send it, the request
 waits on *their* phone and arrives the next time you're both online. Requests you've sent and that
@@ -279,6 +285,12 @@ cancel them. If you decline someone, a repeat request from them is declined auto
 > no server of its own. Some apps don't make that link tappable; copying the message works
 > everywhere. On a computer, clicking the link opens the ChizChat desktop app (installed
 > version) the same way; if ChizChat is already open, the invite appears in the open window.
+
+**Know someone they should meet? Share a contact.** Open the friend's **Contact info**, tap **Share
+contact** and choose who gets it. They receive a card and can add that person with one tap. Your
+friend still has to accept, and sees who shared their contact. Contact cards work between friends,
+not in rooms or teams. If you don't want friends to share *your* contact, turn it off under
+**Settings → Privacy**.
 
 Once it connects, you both appear in each other's friends list. Codes are one-time and
 short-lived; generate a fresh one for each person.
@@ -363,6 +375,16 @@ A **badge** on the right shows how many messages are unread.
 - **Two contacts with the same name** get a short tag after the name (e.g. `DustinTab · 3f9a`).
   They are different ChizChat IDs — usually someone who reinstalled. Their contact info lists the
   others with the same name and when each was last seen, so you can delete the old one.
+
+### Business bots
+
+A business can run its own ChizChat bot: a contact that answers by itself. Add it with its invite or
+QR code, like a friend. Its messages may be saved and read by the business's staff, and it tells you
+so.
+
+If you own a bot, send it the `/owner …` code from its server. A **Bot chats** bar then appears in
+your chat with it. There you can read every conversation, see who **Needs an answer**, and tap **Take
+over** to reply yourself.
 
 ---
 
@@ -450,6 +472,17 @@ into Markdown automatically, rather than dumping plain text.
 The thumb at the right-hand end of the message box sends a **thumbs up** — ChizChat's own chunky neon hand, drawn
 for the app rather than borrowed from your device's font. Send it on its own and it appears
 sticker-sized in the conversation.
+
+### CC stickers
+
+CC, the ChizChat mascot, comes as **12 stickers**, each with or without words. Tap the **CC** button in the message box,
+next to the thumb, then tap a sticker to send it. The button hides while you're typing.
+
+- A sticker plays a short animation when it arrives. **Tap it** to play it again.
+- Someone on an older ChizChat sees the words instead, such as "Love you! 💜".
+- **Settings → Appearance → Show CC**: **Full**, **No movement**, or **Off**, which hides CC everywhere and shows
+  stickers as words. Animations also stop when your device's reduce-motion setting is on.
+- Workspace chats have no stickers.
 
 ### Voice messages
 
@@ -599,7 +632,9 @@ During a call you have:
 - **🎙 Mute / Unmute** your microphone.
 - **🔊 Speaker / Earpiece** — switch the audio route.
 - **📞 End Call** (red).
-- **Minimize to Chat** — shrink the call so you can keep typing while it continues.
+- **Minimize** (the small arrow at the top) — shrink the call so you can keep typing while it continues.
+  Drag the small window out of the way, tap it to open the call again, or mute and hang up from it.
+  It says **Camera on** while the other person can still see you.
 
 A **call timer** runs at the top. If the connection drops mid-call it shows *RECONNECTING…*
 rather than hanging up on you.
@@ -794,7 +829,7 @@ no invite list and no membership.
 
 ### Joining or creating
 
-1. Go to the **Rooms** tab and tap **Join or create a room**.
+1. Go to the **Groups** tab and tap **Join or create a room**.
 2. The name box already holds a fresh, hard-to-guess name such as `sunny-otter-4821` — keep it for
    a new private room (tap 🔀 for another), or type the name someone gave you.
 3. Tap **JOIN ROOM**.
@@ -1161,6 +1196,11 @@ need to be on the same local network as the other person; a hotspot is enough.
 
 - **Messages and files go device-to-device** whenever the two devices can reach each other, and
   they are encrypted in transit either way.
+- **Friends prove who they are.** Each ChizChat has its own security key. Before a chat connects, both
+  sides prove theirs, so nobody can pretend to be your friend by using their ChizChat ID. This needs
+  version 3.5.0 or newer on both sides. If you see **"… security key changed"**, ask your friend in
+  person or by phone before you tap **Accept new key**. It normally means they restored an older
+  backup on a new phone.
 - **When a direct link isn't possible** (often on mobile data), the connection goes through a
   **relay** run by ChizChat at `turn.conewer.com`. The relay passes encrypted traffic along; it
   can't read your messages, calls or files and doesn't store them. It sees the two devices'
@@ -1210,5 +1250,5 @@ Being honest about the edges:
 
 ---
 
-*ChizChat 3.4.0 — built by Sagitta Technologies.*
+*ChizChat 3.5.0 — built by Sagitta Technologies.*
 *Report an issue: https://github.com/logicdreamhub/ChizChat*
