@@ -86,6 +86,19 @@ sides. In older versions, CC stickers appear as words.
 - The chat keeps following when a long reply arrives while it is still scrolling.
 - Small screens: the catalog's price box, the ⋮ menu and the screen sharing buttons stay in view.
 
+## Build your own bot
+
+**[ChizChat Bot](https://github.com/logicdreamhub/ChizChat-Bot)** is an open-source bot server for
+your business. *Customers scan a QR code and chat with it in ChizChat.*
+
+- 💬 **Answers common questions** from a text file you write, for free, with a small model on your own
+  computer.
+- 🧩 **Runs your own commands**, written in any language, such as looking up an order.
+- 🙋 **Your staff can step in** and answer from the ChizChat app.
+
+You run it on your own computer or server. It's an early version, for one-to-one text chats. Start
+with the [quick start](https://github.com/logicdreamhub/ChizChat-Bot#quick-start).
+
 ## Run your own Quiver server
 
 **[Quiver](https://github.com/logicdreamhub/quiver)** is the open-source server behind offline
